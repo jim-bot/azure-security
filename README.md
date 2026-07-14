@@ -19,4 +19,4 @@ This repository serves as a practical knowledge base and toolkit for implementin
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/azure-security.git
+   git clone https://github.com/jim-bot/azure-security.git
